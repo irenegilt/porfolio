@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Irene Gil Talaván | Marketing, Data & Visual Strategy</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+        
+        body { 
+            font-family: 'Plus Jakarta Sans', sans-serif; 
+            scroll-behavior: smooth;
+        }
+
+        .gradient-brand {
+            background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+        }
+
+        .text-gradient {
+            background: linear-gradient(135deg, #4f46e5, #9333ea);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .glass-header {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+
+        .skill-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .skill-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05);
+        }
+
+        .project-img-container {
+            position: relative;
+            overflow: hidden;
+            border-radius: 1.5rem;
+        }
+
+        .project-img-container img {
+            transition: transform 0.5s ease;
+        }
+
+        .project-img-container:hover img {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <!-- Navegación -->
+    <nav class="fixed w-full z-50 glass-header border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-black tracking-tighter">
+                IRENE<span class="text-indigo-600">GIL.</span>
+            </a>
+            <div class="hidden md:flex space-x-8 text-sm font-bold text-slate-600">
+                <a href="#sobre-mi" class="hover:text-indigo-600 transition">Perfil</a>
+                <a href="#proyectos" class="hover:text-indigo-600 transition">Proyectos</a>
+                <a href="#formacion" class="hover:text-indigo-600 transition">Formación</a>
+                <a href="#habilidades" class="hover:text-indigo-600 transition">Skills</a>
+            </div>
+            <a href="mailto:irenegil@gmail.com" class="bg-slate-900 text-white px-6 py-2.5 rounded-full text-sm font-bold hover:bg-indigo-600 transition">
+                Contacto
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero / Header -->
+    <section id="sobre-mi" class="pt-40 pb-20 px-6 bg-white">
+        <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-center">
+            <div>
+                <div class="inline-block px-4 py-1.5 mb-6 bg-indigo-50 border border-indigo-100 rounded-full text-indigo-700 text-xs font-bold uppercase tracking-widest">
+                    Marketing e Investigación de Mercados
+                </div>
+                <h1 class="text-6xl font-extrabold tracking-tight mb-8 leading-[1.1]">
+                    Estrategias de Marketing con <span class="text-gradient">precisión de ingeniera.</span>
+                </h1>
+                <p class="text-xl text-slate-500 mb-10 leading-relaxed max-w-xl">
+                    Apasionada por el análisis de datos y el marketing digital. Mi formación híbrida me permite transformar microdatos en contenido visual de alto impacto.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#proyectos" class="bg-indigo-600 text-white px-8 py-4 rounded-2xl font-bold hover:bg-indigo-700 transition shadow-xl shadow-indigo-100">
+                        Ver Proyectos
+                    </a>
+                    <a href="#" class="bg-slate-50 border border-slate-200 text-slate-700 px-8 py-4 rounded-2xl font-bold hover:bg-slate-100 transition flex items-center">
+                        <i class="fab fa-linkedin mr-2"></i> LinkedIn
+                    </a>
+                </div>
+            </div>
+            <div class="relative">
+                <div class="bg-slate-200 rounded-[3rem] overflow-hidden shadow-2xl border-[12px] border-white relative z-10">
+                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=800" alt="Irene Gil Talaván" class="w-full h-auto">
+                </div>
+                <!-- Badge flotante -->
+                <div class="absolute -bottom-6 -left-6 bg-white p-6 rounded-3xl shadow-xl z-20 border border-slate-50 hidden md:block">
+                    <div class="flex items-center space-x-4">
+                        <div class="w-12 h-12 bg-indigo-100 rounded-2xl flex items-center justify-center text-indigo-600">
+                            <i class="fas fa-chart-line text-xl"></i>
+                        </div>
+                        <div>
+                            <p class="text-xs font-bold text-slate-400 uppercase">Expertise</p>
+                            <p class="text-sm font-bold">Investigación de Mercados</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Habilidades (Datos Reales CV) -->
+    <section id="habilidades" class="py-24 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-extrabold mb-4 italic">Caja de Herramientas</h2>
+                <p class="text-slate-500">Competencias técnicas validadas por proyectos reales.</p>
+            </div>
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Skill 1 -->
+                <div class="bg-white p-8 rounded-3xl border border-slate-200 skill-card text-center">
+                    <div class="text-3xl font-black text-indigo-600 mb-2">100%</div>
+                    <p class="text-sm font-bold text-slate-700 uppercase tracking-tight">Ofimática e IA</p>
+                </div>
+                <!-- Skill 2 -->
+                <div class="bg-white p-8 rounded-3xl border border-slate-200 skill-card text-center">
+                    <div class="text-3xl font-black text-indigo-600 mb-2">92%</div>
+                    <p class="text-sm font-bold text-slate-700 uppercase tracking-tight">Investigación</p>
+                </div>
+                <!-- Skill 3 -->
+                <div class="bg-white p-8 rounded-3xl border border-slate-200 skill-card text-center">
+                    <div class="text-3xl font-black text-indigo-600 mb-2">87%</div>
+                    <p class="text-sm font-bold text-slate-700 uppercase tracking-tight">Edición Vídeo</p>
+                </div>
+                <!-- Skill 4 -->
+                <div class="bg-white p-8 rounded-3xl border border-slate-200 skill-card text-center">
+                    <div class="text-3xl font-black text-indigo-600 mb-2">85%</div>
+                    <p class="text-sm font-bold text-slate-700 uppercase tracking-tight">SEO & SEM</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Proyectos -->
+    <section id="proyectos" class="py-32 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex justify-between items-end mb-16">
+                <div>
+                    <h2 class="text-4xl font-extrabold tracking-tight">Proyectos Destacados</h2>
+                    <p class="text-slate-500 mt-2">Casos de estudio y experiencias profesionales.</p>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-12">
+                <!-- TFG -->
+                <div class="group">
+                    <div class="project-img-container bg-slate-100 mb-6 aspect-video flex items-center justify-center">
+                        <img src="https://images.unsplash.com/photo-1551288049-bbbda546697a?auto=format&fit=crop&q=80&w=800" alt="Análisis TFG" class="w-full h-full object-cover">
+                    </div>
+                    <span class="text-indigo-600 font-bold text-xs uppercase tracking-widest">Investigación (TFG)</span>
+                    <h3 class="text-2xl font-bold mt-2 mb-3">Patrones de Consumo en España</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">Estudio comparativo pre y post-pandemia utilizando análisis de macrodatos para identificar oportunidades de mercado.</p>
+                </div>
+
+                <!-- Insolamis -->
+                <div class="group">
+                    <div class="project-img-container bg-slate-100 mb-6 aspect-video flex items-center justify-center">
+                        <img src="https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&fit=crop&q=80&w=800" alt="Insolamis Marketing" class="w-full h-full object-cover">
+                    </div>
+                    <span class="text-indigo-600 font-bold text-xs uppercase tracking-widest">Marketing Social</span>
+                    <h3 class="text-2xl font-bold mt-2 mb-3">Plan Estratégico Insolamis</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">Colaboración con asociación de discapacidad intelectual en Salamanca para captación de voluntarios y donantes.</p>
+                </div>
+
+                <!-- Two Bags -->
+                <div class="group">
+                    <div class="project-img-container bg-slate-100 mb-6 aspect-video flex items-center justify-center">
+                        <img src="https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&q=80&w=800" alt="Two Bags Brand" class="w-full h-full object-cover">
+                    </div>
+                    <span class="text-indigo-600 font-bold text-xs uppercase tracking-widest">Emprendimiento</span>
+                    <h3 class="text-2xl font-bold mt-2 mb-3">Two Bags (Fundadora)</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">Marca de Tote Bags con gestión integral: desde la identidad visual y web hasta campañas de email marketing.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formación Académica -->
+    <section id="formacion" class="py-24 bg-slate-900 text-white">
+        <div class="max-w-4xl mx-auto px-6">
+            <h2 class="text-3xl font-extrabold mb-16 text-center">Trayectoria Académica</h2>
+            <div class="space-y-12">
+                <!-- Máster -->
+                <div class="flex gap-8 items-start">
+                    <div class="w-16 h-16 rounded-2xl bg-white/10 flex items-center justify-center shrink-0 border border-white/10">
+                        <i class="fas fa-graduation-cap text-indigo-400"></i>
+                    </div>
+                    <div>
+                        <div class="text-indigo-400 font-bold mb-1">2025 - 2026</div>
+                        <h4 class="text-xl font-bold">Máster Formación de Profesorado</h4>
+                        <p class="text-slate-400 mt-1">Universidad de Salamanca</p>
+                    </div>
+                </div>
+                <!-- Grado -->
+                <div class="flex gap-8 items-start">
+                    <div class="w-16 h-16 rounded-2xl bg-white/10 flex items-center justify-center shrink-0 border border-white/10">
+                        <i class="fas fa-university text-indigo-400"></i>
+                    </div>
+                    <div>
+                        <div class="text-indigo-400 font-bold mb-1">2021 - 2025</div>
+                        <h4 class="text-xl font-bold">Marketing e Investigación de Mercados</h4>
+                        <p class="text-slate-400 mt-1">Universidad de Valladolid</p>
+                    </div>
+                </div>
+                <!-- Ingeniería -->
+                <div class="flex gap-8 items-start">
+                    <div class="w-16 h-16 rounded-2xl bg-white/10 flex items-center justify-center shrink-0 border border-white/10">
+                        <i class="fas fa-code text-indigo-400"></i>
+                    </div>
+                    <div>
+                        <div class="text-indigo-400 font-bold mb-1">2020 - 2021</div>
+                        <h4 class="text-xl font-bold">Ingeniería Informática (1er año)</h4>
+                        <p class="text-slate-400 mt-1">Universidad de Valladolid</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-20 bg-white border-t border-slate-100 text-center">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-3xl font-black italic tracking-tighter mb-8">IRENE GIL.</h2>
+            <div class="flex justify-center space-x-6 mb-12">
+                <a href="mailto:irenegil@gmail.com" class="text-slate-400 hover:text-indigo-600 transition text-2xl"><i class="fas fa-envelope"></i></a>
+                <a href="#" class="text-slate-400 hover:text-indigo-600 transition text-2xl"><i class="fab fa-linkedin"></i></a>
+                <a href="#" class="text-slate-400 hover:text-indigo-600 transition text-2xl"><i class="fab fa-instagram"></i></a>
+            </div>
+            <p class="text-slate-400 text-xs font-bold uppercase tracking-widest">
+                Salamanca & Valladolid • Disponible Julio 2025
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
